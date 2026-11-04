@@ -1,0 +1,9 @@
+{
+  "image_a": "d:\\Deeplearning\\DeepSign-AI\\DeepSign-AI\\DeepSign-AI\\data\\raw\\full_org\\original_4_1.png",
+  "image_b": "d:\\Deeplearning\\DeepSign-AI\\DeepSign-AI\\DeepSign-AI\\data\\raw\\full_forg\\forgeries_4_1.png",
+  "prediction": "Forged / Non-match",
+  "similarity_score": 22.17,
+  "cosine_similarity": -0.2116,
+  "euclidean_distance": 1.5567,
+  "confidence": 100.0
+}
